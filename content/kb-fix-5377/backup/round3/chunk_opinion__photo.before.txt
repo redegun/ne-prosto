@@ -1,0 +1,1 @@
+<img src="[[+source.src:pthumb=`h=150&w=150&&zc=1&q=100`]]" alt="[[+alt]]" class="opinion-author__img">

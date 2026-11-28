@@ -53,8 +53,8 @@
       "name": null,
       "field": "content",
       "path": "templates/7.html",
-      "expected": "0fe08a485913da9ea306038edafe80714238155633ee79066248d273d2f05ad4",
-      "target": "0fe08a485913da9ea306038edafe80714238155633ee79066248d273d2f05ad4"
+      "expected": "83eac0afd7ad8c2ad251430d4dfdfd219eabbcbdd5ef604136b0a3e04578d9e7",
+      "target": "83eac0afd7ad8c2ad251430d4dfdfd219eabbcbdd5ef604136b0a3e04578d9e7"
     },
     {
       "type": "modTemplate",
@@ -233,8 +233,8 @@
       "name": "np_team",
       "field": "snippet",
       "path": "chunks/np_team.html",
-      "expected": "4dac6e7fa53764cc265f6c157b701957264e57ff9894934baf38954cc1967ca8",
-      "target": "4dac6e7fa53764cc265f6c157b701957264e57ff9894934baf38954cc1967ca8"
+      "expected": "9e9582478e8c08c61002fb63c0b7d89f7e60c6dc1cd7d113c98cfc4e153f3d52",
+      "target": "9e9582478e8c08c61002fb63c0b7d89f7e60c6dc1cd7d113c98cfc4e153f3d52"
     },
     {
       "type": "modResource",

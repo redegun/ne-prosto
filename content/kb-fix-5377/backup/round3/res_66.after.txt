@@ -1,0 +1,23 @@
+<div class="slono-intro"><img alt="Слоно: обложка — слон на шаре с логотипом" class="slono-intro__img" src="assets/portfolio/img/presentation/slono/slono-intro.png" /></div>
+
+<div class="slono-wrapper">
+<div class="presentation-item"><img alt="Слоно: первый экран «Доставка с температурным режимом»" class="presentation-item__img" src="assets/portfolio/img/presentation/slono/slono-02.png" /></div>
+
+<div class="presentation-item"><img alt="Слоно: страница «Мясные продукты»" class="presentation-item__img" src="assets/portfolio/img/presentation/slono/slono-03.png" /></div>
+
+<div class="presentation-item"><img alt="Слоно: страница «Рыбные продукты»" class="presentation-item__img" src="assets/portfolio/img/presentation/slono/slono-04.png" /></div>
+
+<div class="presentation-item"><img alt="Слоно: страница «Молочная продукция»" class="presentation-item__img" src="assets/portfolio/img/presentation/slono/slono-05.png" /></div>
+
+<div class="presentation-item"><img alt="Слоно: страница «Кондитерские изделия»" class="presentation-item__img" src="assets/portfolio/img/presentation/slono/slono-06.png" /></div>
+
+<div class="presentation-item"><img alt="Слоно: страница «Овощи и фрукты»" class="presentation-item__img" src="assets/portfolio/img/presentation/slono/slono-07.png" /></div>
+
+<div class="presentation-item"><img alt="Слоно: страница «Цветы»" class="presentation-item__img" src="assets/portfolio/img/presentation/slono/slono-08.png" /></div>
+
+<div class="presentation-item"><img alt="Слоно: блок «Наши рефрижераторы»" class="presentation-item__img" src="assets/portfolio/img/presentation/slono/slono-09.png" /></div>
+
+<div class="presentation-item"><img alt="Слоно: страница «Контакты» с картой" class="presentation-item__img" src="assets/portfolio/img/presentation/slono/slono-10.png" /></div>
+</div>
+
+<div class="slono-fin"><!-- <div class="slono-wrapper"> --><img alt="Слоно: рефрижератор с логотипом, контурный рисунок" class="slono-fin__img" src="assets/portfolio/img/presentation/slono/slono-11.png" /> <!-- </div> --></div>

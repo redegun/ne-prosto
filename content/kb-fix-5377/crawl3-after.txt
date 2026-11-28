@@ -1,0 +1,83 @@
+8 https://ne-prosto.ru/
+1 https://ne-prosto.ru/podderzhka/prodvizhenie
+1 https://ne-prosto.ru/uslugi/sajtyi
+1 https://ne-prosto.ru/podderzhka/podderzhka
+1 https://ne-prosto.ru/uslugi/logotipyi-firmennyie-stili
+1 https://ne-prosto.ru/podderzhka/soczseti
+1 https://ne-prosto.ru/portfolio/sajt-dlya-shkolyi-inostrannyix-yazyikov
+1 https://ne-prosto.ru/uslugi/reklamnyie-kampanii
+7 https://ne-prosto.ru/uslugi/
+1 https://ne-prosto.ru/portfolio/logotip-dlya-geodezicheskojkompanii-arshin
+2 https://ne-prosto.ru/uslugi/ii-assistent-dlya-biznesa
+1 https://ne-prosto.ru/koordinatyi
+1 https://ne-prosto.ru/blog/instrumenty-dlya-firmennogo-stilya
+2 https://ne-prosto.ru/kompaniya/
+1 https://ne-prosto.ru/blog/besplatnye-kirillicheskie-shrifty
+1 https://ne-prosto.ru/blog/gde-brat-foto-i-illyustracii-stoki
+1 https://ne-prosto.ru/blog/servisy-dlya-podbora-cveta
+1 https://ne-prosto.ru/blog/priznaki-chto-pora-na-rebrending
+1 https://ne-prosto.ru/blog/upakovka-kotoraya-prodaet-priemy
+1 https://ne-prosto.ru/blog/kuda-propadayut-zayavki-iz-messendzherov
+1 https://ne-prosto.ru/blog/chat-bot-ili-ii-assistent
+1 https://ne-prosto.ru/portfolio/internet-magazin-topwaters
+1 https://ne-prosto.ru/blog/oshibki-vnedreniya-ii-v-biznes
+1 https://ne-prosto.ru/portfolio/presentation-trump
+1 https://ne-prosto.ru/blog/skorost-otveta-na-zayavku
+10 https://ne-prosto.ru/portfolio/presentation-stdfast
+1 https://ne-prosto.ru/blog/kak-poschitat-poteryannye-zayavki
+1 https://ne-prosto.ru/portfolio/presentation-slono
+1 https://ne-prosto.ru/blog/vse-obrashheniya-v-odnom-okne
+14 https://ne-prosto.ru/portfolio/presentation-servisok
+1 https://ne-prosto.ru/blog/zapisi-zvonkov-dlya-ii-assistenta
+1 https://ne-prosto.ru/portfolio/presentation-sadodel
+1 https://ne-prosto.ru/blog/chto-sprosit-u-klienta-pri-pervom-obrashhenii
+1 https://ne-prosto.ru/blog/novyj-ili-postoyannyj-klient
+1 https://ne-prosto.ru/blog/etapy-razrabotki-sajta
+1 https://ne-prosto.ru/blog/tovarnyj-znak-i-logotip
+1 https://ne-prosto.ru/blog/politika-konfidencialnosti-dlya-sajta
+1 https://ne-prosto.ru/blog/utp-kak-sformulirovat
+1 https://ne-prosto.ru/blog/tekhnicheskoe-zadanie-na-sajt
+1 https://ne-prosto.ru/blog/firmennyj-shrift-kak-vybrat
+1 https://ne-prosto.ru/blog/skorost-zagruzki-sajta
+1 https://ne-prosto.ru/blog/koncepciya-reklamnoj-kampanii
+1 https://ne-prosto.ru/blog/iz-chego-skladyvaetsya-stoimost-sajta
+1 https://ne-prosto.ru/blog/nejming-kompanii
+1 https://ne-prosto.ru/blog/redizajn-sajta
+1 https://ne-prosto.ru/blog/korporativnyj-sajt-razdely
+1 https://ne-prosto.ru/blog/kreativy-dlya-reklamy
+1 https://ne-prosto.ru/blog/semanticheskoe-yadro-sajta
+--- by file (top 60)
+36 ico-eye.svg | article-view__img
+3 ico-paperclip.svg | 
+3 ico-cup.svg | project-developer__img
+2 branding-960.webp | np-service__image
+2 web-960.webp | np-service__image
+2 packaging-960.webp | np-service__image
+2 advertising-960.webp | np-service__image
+2 promotion-960.webp | 
+2 support-960.webp | 
+2 social-960.webp | 
+2 servisok-pellet.png | servisok-item__pellet
+2 servisok-cross.png | servisok-item__cross
+2 servisok-dots.png | servisok-item__dots
+2 servisok-ball.png | servisok-item__ball
+2 servisok-circle.png | servisok-item__circle
+1 ico-bubble_hash.png | about-item__img
+1 ico-sword_pen.png | about-item__img
+1 vodopoev-leafs.png | vodopoev-intro_bg
+1 trump-balloon_red.png | trump-balloon
+1 n-1.png | presentation-item__number
+1 n-2.png | presentation-item__number_odd
+1 n-3.png | presentation-item__number
+1 n-4.png | presentation-item__number_odd
+1 n-5.png | presentation-item__number
+1 n-6.png | presentation-item__number_odd
+1 n-7.png | presentation-item__number
+1 std-fin_heart_blur.png | stdfast-fin__elmbg_left
+1 std-fin_layer.svg | stdfast-fin__layer
+1 std-fin_heart_blur.png | stdfast-fin__elmbg_right
+1 servisok-cross.png | servisok-intro__cross
+1 servisok-pellet.png | servisok-intro__pellet
+1 servisok-triangle.png | servisok-intro__triangle
+1 servisok-rhomb.png | servisok-item__rhomb
+1 sadodel-tree.png | sadodel-mob__tree
