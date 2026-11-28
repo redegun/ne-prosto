@@ -1,0 +1,21 @@
+{
+  "alias": "kak-napisat-kejs-dlya-sajta",
+  "pagetitle": "Как написать кейс для сайта, чтобы ему поверили",
+  "titl": "Как написать кейс для сайта: материалы и результат — Непросто",
+  "description": "Как написать кейс для сайта: собрать материалы, показать решения и подтвердить результат. Разбираем на примерах студии, что подготовить и проверить перед публикацией.",
+  "introtext": "Что собрать до написания кейса, как показать ход работы и описать результат без громких обещаний. На примерах проектов СТАНКИН и PeoplePay.",
+  "contentFile": "sites/ne-prosto/seo/blog/kak-napisat-kejs-dlya-sajta/article.html",
+  "cover": "sites/ne-prosto/seo/blog/kak-napisat-kejs-dlya-sajta/cover.png",
+  "coverAlt": "Материалы проекта на столе студии: рабочие изображения и готовая модель",
+  "images": [
+    {
+      "file": "sites/ne-prosto/seo/blog/kak-napisat-kejs-dlya-sajta/dokazatelstva.png",
+      "name": "dokazatelstva"
+    }
+  ],
+  "cta": {
+    "title": "Готовите кейсы для сайта?",
+    "text": "Разберём задачу сайта, состав материалов и структуру страниц.",
+    "button": "Обсудить мою задачу"
+  }
+}

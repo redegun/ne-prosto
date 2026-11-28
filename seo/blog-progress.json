@@ -341,7 +341,7 @@
     },
     {
       "order": 15,
-      "status": "pending",
+      "status": "done",
       "cluster": "sajty",
       "alias": "kak-napisat-kejs-dlya-sajta",
       "title": "Как написать кейс для сайта, чтобы ему поверили",
@@ -354,7 +354,12 @@
       "secondaryTargets": [
         "/portfolio/"
       ],
-      "notes": "Wordstat: «кейсы на сайте» засорён играми, спрос — хвосты. Примеры — только реальные кейсы студии из /portfolio/ (People Pay, СТАНКИН) с их страниц."
+      "notes": "Wordstat: «кейсы на сайте» засорён играми, спрос — хвосты. Примеры — только реальные кейсы студии из /portfolio/ (People Pay, СТАНКИН) с их страниц.",
+      "resourceId": 130,
+      "url": "https://ne-prosto.ru/blog/kak-napisat-kejs-dlya-sajta",
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T23:47:21.651574+03:00",
+      "chars": 6438
     },
     {
       "order": 16,

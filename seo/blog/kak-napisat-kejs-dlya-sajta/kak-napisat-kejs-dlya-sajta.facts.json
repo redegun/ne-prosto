@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "fails": [],
+  "warnings": [],
+  "warningsTotal": 0,
+  "infra": [],
+  "models": {},
+  "sourcesFetched": [
+    "https://ne-prosto.ru/portfolio/",
+    "https://ne-prosto.ru/portfolio/peoplepay",
+    "https://ne-prosto.ru/portfolio/poezd-stankin",
+    "https://ne-prosto.ru/uslugi/sajtyi"
+  ],
+  "checked": 0,
+  "fixable": 0,
+  "manualReview": {
+    "status": "PASS",
+    "articleSha256": "9cdd2d5209ea937bf1fc98f7e251734c7ddac317d2968972e1d6b116b79bee7f",
+    "claims": [
+      {
+        "claim": "СТАНКИН: полная 3D-модель, размещение оформления, подгонка деталей и стыков, визуализации и фотографии реализации",
+        "source": "https://ne-prosto.ru/portfolio/poezd-stankin",
+        "verdict": "confirmed"
+      },
+      {
+        "claim": "PeoplePay: редизайн разделов услуг и карт, карусели стран, статьи, микроразметка и формы с защитой от спама",
+        "source": "https://ne-prosto.ru/portfolio/peoplepay",
+        "verdict": "confirmed"
+      },
+      {
+        "claim": "Начинаем с задачи и состава материалов, проектируем структуру и путь посетителя",
+        "source": "https://ne-prosto.ru/uslugi/sajtyi",
+        "verdict": "confirmed"
+      }
+    ],
+    "normativeClaims": 0,
+    "pricesDeadlinesGuarantees": 0,
+    "research": "top-5 SERP: Pressfeed, 1PS, IT-Agency, vc.ru, Skillbox. Общие подтемы: структура, интервью, выбор проекта, результат и оформление. Угол статьи: доказательства до текста, результат без процентов роста, различение рендера и реализации.",
+    "typicalErrorsAddressed": [
+      "нет своего H1; 6 H2; 2 списка",
+      "дедуп с sitemap, лентой и полным списком ресурсов, включая черновики",
+      "факты студии сверены с живыми страницами; нет приписанного роста продаж",
+      "все 4 ссылки от корня проверены HTTP 200, есть ссылка услуги",
+      "обе картинки 1536x1024 просмотрены: без людей, букв и логотипов"
+    ]
+  }
+}
