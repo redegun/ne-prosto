@@ -363,7 +363,7 @@
     },
     {
       "order": 16,
-      "status": "pending",
+      "status": "done",
       "cluster": "sajty",
       "alias": "komu-prinadlezhit-domen",
       "title": "Кому принадлежит домен сайта и как это проверить",
@@ -375,7 +375,12 @@
         "/blog/etapy-razrabotki-sajta"
       ],
       "notes": "Информационный интент. Как проверить администратора домена и оформить доступ на компанию. Keys.so, Москва, 25.11.2026: 2661 широкая, 328 в кавычках, 317 точная в месяц.",
-      "source": "task-#4921"
+      "source": "task-#4921",
+      "resourceId": 131,
+      "url": "https://ne-prosto.ru/blog/komu-prinadlezhit-domen",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T10:43:11.015216+03:00",
+      "chars": 6482
     },
     {
       "order": 17,

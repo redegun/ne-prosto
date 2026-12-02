@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "file": "sites/ne-prosto/seo/blog/komu-prinadlezhit-domen/article.html",
+  "words": 874,
+  "sections": 6,
+  "not_x_but_y": 0,
+  "refrains": {
+    "не доказывает": 0,
+    "не заменяет": 0,
+    "не гарантирует": 0,
+    "по инструкции/документации": 0
+  },
+  "morals": 0,
+  "callouts": 0,
+  "labels": 0,
+  "leaks": 0,
+  "fails": [],
+  "warns": [
+    "почти нет конкретики: 0 цифр на 874 слов — проверь, есть ли факты из источников клиента"
+  ],
+  "manualReview": {
+    "genre": "article",
+    "depth": "full",
+    "status": "PASS",
+    "before": {
+      "labels": 0,
+      "leaks": 0,
+      "not_but": 0,
+      "morals": 0,
+      "callouts": 0
+    },
+    "after": {
+      "labels": 0,
+      "leaks": 0,
+      "not_but": 0,
+      "morals": 0,
+      "callouts": 0
+    },
+    "edits": "Убраны тяжёлая формулировка о дальнейшем оформлении и расплывчатая фраза о счёте. Новые факты не добавлены.",
+    "warningReview": "Числа для этой темы не нужны: конкретика — карточка домена, администратор, перенос кабинета, восстановление доступа."
+  }
+}

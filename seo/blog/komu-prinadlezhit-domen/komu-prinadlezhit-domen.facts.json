@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "fails": [],
+  "warnings": [],
+  "warningsTotal": 0,
+  "infra": [],
+  "models": {},
+  "sourcesFetched": [
+    "https://help.reg.ru/support/domains/administrator-domena/skrytiye-personalnykh-dannykh-administratora-domena",
+    "https://help.reg.ru/support/domains/administrator-domena/smena-administratora-domena-v-zonakh-ru-su-rf",
+    "https://help.reg.ru/support/domains/obshchaya-informatsiya-o-domenakh/kak-uznat-vladeltsa-sayta",
+    "https://help.reg.ru/support/domains/perenos-domena/perenos-domenov-vnutri-reg-ru/polnaya-peredacha-domena-na-drugoy-akkaunt-pri-nalichii-dostupa-k-akkauntu",
+    "https://ne-prosto.ru/blog/etapy-razrabotki-sajta",
+    "https://ne-prosto.ru/portfolio/",
+    "https://ne-prosto.ru/uslugi/sajtyi"
+  ],
+  "checked": 0,
+  "fixable": 0,
+  "manualReview": {
+    "status": "PASS",
+    "studioClaims": "Состав работ в последнем абзаце соответствует живой /uslugi/sajtyi; цены, сроки, гарантии, клиенты и кейсы отсутствуют.",
+    "technicalClaims": [
+      "Whois: регистратор и сведения о регистрации — справка Рег.ру Как узнать владельца сайта",
+      "Private Person — справка Рег.ру Скрытие персональных данных администратора домена",
+      "Перенос между аккаунтами не меняет администратора .ru/.su/.рф — Полная передача домена на другой аккаунт",
+      "Порядок смены зависит от сторон — Смена администратора домена в зонах .ru, .su, .рф"
+    ],
+    "normativeClaims": "Нет ссылок на нормы права, сумм и сроков процедур.",
+    "dedup": "sitemap, лента, план и np-publish list: дублей slug/интента нет, только шесть старых черновиков.",
+    "research": "Первый поиск VPS вернул нерелевантный топ; уточняющий поиск и встроенный поиск нашли справку регистратора. Пробел типовых материалов: отличие переноса кабинета от смены администратора, проверка после передачи."
+  },
+  "liveQA": {
+    "status": "PASS",
+    "resourceId": 131,
+    "h1": 1,
+    "title": "matches",
+    "description": "matches",
+    "cover": [
+      1536,
+      1024
+    ],
+    "bodyImage": [
+      1200,
+      800
+    ],
+    "links": "all 200",
+    "feed": true,
+    "sitemap": true,
+    "tocItems": 6,
+    "mobileWidth": 390,
+    "mobileScrollWidth": 390,
+    "desktopWidth": 1440,
+    "desktopScrollWidth": 1425,
+    "heroCrop": false
+  }
+}
