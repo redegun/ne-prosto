@@ -33,7 +33,7 @@ foreach($P['files'] as $f){ if(!in_array($f['pkg'],$pk,true))continue; $p=$f['pa
  if($f['op']==='text'){ $a=$rev?$f['repl']:$f['find'];$b=$rev?$f['find']:$f['repl']; $n=substr_count($fv[$p],$a); if($n!==1)bad("$p: найдено $n: ".substr($a,0,60)); $fv[$p]=str_replace($a,$b,$fv[$p]); } }
 foreach($objs as $id=>$z)$bak['ops'][]=['el',$id,$orig[$id]]; foreach($fo as $p=>$c)$bak['files'][$p]=base64_encode($c);
 echo "$mode ".implode(',',$pk).": элементов ".count($objs).", прочих действий ".count($todo).", файлов ".count($fv)."+".count($new)."\n";
-if($mode==='dry')exit(0);
+if($mode==='dry'||getenv('DRY')==='1')exit(0);
 @mkdir($B,0700,true); $bf=$B.implode('-',$pk).'-'.$mode.'-'.date('His').'.json'; file_put_contents($bf,json_encode($bak,JSON_UNESCAPED_UNICODE)); chmod($bf,0600); if(filesize($bf)<30)bad('бэкап пуст'); echo "бэкап $bf ".filesize($bf)."\n";
 foreach($new as $p=>$c){ if($rev){continue;} @mkdir(dirname($root.$p),0755,true); if(file_put_contents($root.$p,$c)!==strlen($c))bad("запись $p"); chmod($root.$p,0644); }
 foreach($fv as $p=>$c){ $m=fileperms($root.$p)&0777; $t=$root.$p.'.tmp'.getmypid(); if(file_put_contents($t,$c)!==strlen($c))bad("запись $p"); chmod($t,$m); rename($t,$root.$p); }

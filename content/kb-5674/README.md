@@ -23,7 +23,7 @@
 Бэкап на хостинге: `~/ne-prosto/_agent_archives/task5674-kb-20261203/` (вне webroot, 0700). Там исходные файлы
 (`files/static-before.tgz`) и отдельный JSON на каждый пакет. Откат пакета — `apply/run.sh revert "p6"` (нужны payload.json и applier.php
 рядом; payload собирают build.py и build_titles.py из dump.json, dump.json в git не кладём).
-Порядок для p2: сначала `p2b`, потом `p2`. После отката p6 или p7 поднять версию site.css / site.js в чанках head и head_2019.
+Откат проверен 03.12 без записи (`DRY=1 MODE=revert`): p11, p10, p9, p8, ver, p7, p6, p5 и p2b находят свои места. Порядок для p2: сначала `p2b`, потом `p2`. После отката p6 или p7 поднять версию site.css / site.js в чанках head и head_2019.
 Карты (p10): снять с публикации ресурсы 132–135, вернуть content ресурса 27 и robots.txt из p10-apply-*.json.
 
 ## Новое правило для статей
