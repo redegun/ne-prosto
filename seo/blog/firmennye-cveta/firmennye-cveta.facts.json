@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "fails": [],
+  "warnings": [],
+  "warningsTotal": 0,
+  "infra": [],
+  "models": {},
+  "sourcesFetched": [
+    "https://ne-prosto.ru/blog/servisy-dlya-podbora-cveta",
+    "https://ne-prosto.ru/portfolio/",
+    "https://ne-prosto.ru/uslugi/logotipyi-firmennyie-stili"
+  ],
+  "checked": 0,
+  "fixable": 0,
+  "manualReview": {
+    "status": "PASS",
+    "studioClaims": [
+      {
+        "claim": "Начинаем с задачи, аудитории и носителей; работаем со знаком, цветом, типографикой и графикой; показываем решение на носителях",
+        "source": "https://ne-prosto.ru/uslugi/logotipyi-firmennyie-stili"
+      }
+    ],
+    "technicalClaims": [
+      {
+        "claim": "RGB для экрана, CMYK для полноцветной печати; часть RGB вне охвата CMYK; при преобразовании меняется насыщенность; диапазон CMYK зависит от условий печати",
+        "source": "https://helpx.adobe.com/photoshop/desktop/adjust-color/choose-colors/color-modes-in-photoshop.html"
+      }
+    ],
+    "unsupportedStudioPricesDeadlinesCases": 0
+  }
+}

@@ -384,7 +384,7 @@
     },
     {
       "order": 17,
-      "status": "pending",
+      "status": "done",
       "cluster": "firstil",
       "alias": "firmennye-cveta",
       "title": "Фирменные цвета: как согласовать палитру для экрана и печати",
@@ -396,7 +396,12 @@
         "/blog/servisy-dlya-podbora-cveta"
       ],
       "notes": "Информационный интент. Как принять готовую палитру на реальных носителях: контраст, версии для экрана и печати. Без подборки сервисов. Keys.so, Москва, 25.11.2026: 7290 широкая, 21 в кавычках, 21 точная в месяц.",
-      "source": "task-#4921"
+      "source": "task-#4921",
+      "resourceId": 136,
+      "url": "https://ne-prosto.ru/blog/firmennye-cveta",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T23:46:52.435354+03:00",
+      "chars": 6605
     },
     {
       "order": 18,
