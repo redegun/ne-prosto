@@ -405,7 +405,7 @@
     },
     {
       "order": 18,
-      "status": "pending",
+      "status": "done",
       "cluster": "reklama",
       "alias": "mediaplan-reklamnoj-kampanii",
       "title": "Медиаплан рекламной кампании: что проверить перед согласованием",
@@ -417,7 +417,12 @@
         "/blog/koncepciya-reklamnoj-kampanii"
       ],
       "notes": "Информационный интент. Как читать таблицу размещений, календарь и бюджет по каналам. Концепцию и креативы считать уже согласованными. Keys.so, Москва, 25.11.2026: 134 широкая, 3 в кавычках, 3 точная в месяц.",
-      "source": "task-#4921"
+      "source": "task-#4921",
+      "resourceId": 137,
+      "url": "https://ne-prosto.ru/blog/mediaplan-reklamnoj-kampanii",
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T23:48:09.678925+03:00",
+      "chars": 6861
     },
     {
       "order": 19,

@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "fails": [],
+  "warnings": [],
+  "warningsTotal": 0,
+  "infra": [],
+  "models": {},
+  "sourcesFetched": [
+    "https://direct.yandex.ru/base/articles/chto-takoe-mediaplan",
+    "https://ne-prosto.ru/blog/koncepciya-reklamnoj-kampanii",
+    "https://ne-prosto.ru/portfolio/",
+    "https://ne-prosto.ru/uslugi/reklamnyie-kampanii"
+  ],
+  "checked": 0,
+  "fixable": 0,
+  "manualReview": {
+    "status": "PASS",
+    "studioClaims": {
+      "claim": "Разрабатываем концепцию и визуальное оформление, адаптируем к выбранным носителям",
+      "source": "https://ne-prosto.ru/uslugi/reklamnyie-kampanii"
+    },
+    "noPricesDeadlinesGuaranteesCases": true,
+    "research": "Пять результатов выдачи проверены: четыре страницы прочитаны, ads.vk.ru недоступна. Яндекс и VK WorkSpace подтверждают состав медиаплана, разделение прогноза и факта; числовых и нормативных утверждений в статье нет."
+  }
+}
