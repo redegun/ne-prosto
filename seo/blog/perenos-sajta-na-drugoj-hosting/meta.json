@@ -1,0 +1,21 @@
+{
+  "alias": "perenos-sajta-na-drugoj-hosting",
+  "pagetitle": "Как перенести сайт на другой хостинг и проверить его работу",
+  "titl": "Как перенести сайт на другой хостинг — Непросто",
+  "description": "Как перенести сайт на другой хостинг с прежним доменом: подготовить копию, проверить страницы и заявки, учесть почту и DNS, затем отключить старый сервер.",
+  "introtext": "Переезд сайта с сохранением домена и адресов страниц. Что согласовать с исполнителем и проверить до отключения старого хостинга.",
+  "contentFile": "sites/ne-prosto/seo/blog/perenos-sajta-na-drugoj-hosting/article.html",
+  "cover": "sites/ne-prosto/seo/blog/perenos-sajta-na-drugoj-hosting/cover.png",
+  "coverAlt": "Перенос сайта между серверами с сохранением страниц",
+  "images": [
+    {
+      "file": "sites/ne-prosto/seo/blog/perenos-sajta-na-drugoj-hosting/proverka.png",
+      "name": "proverka"
+    }
+  ],
+  "cta": {
+    "title": "Планируете перенос сайта?",
+    "text": "Обсудим задачу и текущее состояние сайта.",
+    "button": "Обсудить мою задачу"
+  }
+}

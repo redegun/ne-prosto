@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "fails": [],
+  "warnings": [],
+  "warningsTotal": 0,
+  "infra": [],
+  "models": {},
+  "sourcesFetched": [
+    "https://developers.google.com/search/docs/crawling-indexing/site-move-no-url-changes?hl=ru",
+    "https://ne-prosto.ru/blog/redizajn-sajta",
+    "https://ne-prosto.ru/podderzhka/podderzhka",
+    "https://ne-prosto.ru/portfolio/",
+    "https://ne-prosto.ru/uslugi/sajtyi"
+  ],
+  "checked": 0,
+  "fixable": 0,
+  "manualReview": {
+    "status": "PASS",
+    "studioClaims": "Только поддержка, новые страницы и материалы, объём по задаче — подтверждено /podderzhka/podderzhka. Цен, сроков, гарантий и кейсов нет.",
+    "technicalSource": "https://developers.google.com/search/docs/crawling-indexing/site-move-no-url-changes?hl=ru",
+    "checked": [
+      "Проверка копии перед DNS",
+      "TTL",
+      "Снятие тестовых запретов",
+      "Журналы двух серверов перед отключением"
+    ],
+    "research": "Первые пять тематических результатов: Rush Analytics, Maxiplace, AdminVPS, nic.ru, 2domains. Выдача содержит нерелевантные результаты. Угол статьи — приёмка владельцем с отдельной проверкой почты и изменений данных."
+  }
+}

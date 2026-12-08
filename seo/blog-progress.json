@@ -426,7 +426,7 @@
     },
     {
       "order": 19,
-      "status": "pending",
+      "status": "done",
       "cluster": "sajty",
       "alias": "perenos-sajta-na-drugoj-hosting",
       "title": "Как перенести сайт на другой хостинг и проверить, что всё работает",
@@ -439,7 +439,12 @@
         "/blog/redizajn-sajta"
       ],
       "notes": "Информационный интент. Перенос на другой сервер с сохранением домена и URL, проверка копии, DNS и почты. Без смены структуры и редизайна. Keys.so, Москва, 25.11.2026: 198 широкая, 28 в кавычках, 28 точная в месяц.",
-      "source": "task-#4921"
+      "source": "task-#4921",
+      "resourceId": 138,
+      "url": "https://ne-prosto.ru/blog/perenos-sajta-na-drugoj-hosting",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T23:46:20.289566+03:00",
+      "chars": 6863
     },
     {
       "order": 20,
