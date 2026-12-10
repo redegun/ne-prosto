@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "fails": [],
+  "warnings": [],
+  "warningsTotal": 0,
+  "infra": [],
+  "models": {},
+  "sourcesFetched": [
+    "https://ne-prosto.ru/blog/firmennye-cveta",
+    "https://ne-prosto.ru/blog/instrumenty-dlya-firmennogo-stilya",
+    "https://ne-prosto.ru/portfolio/",
+    "https://ne-prosto.ru/uslugi/logotipyi-firmennyie-stili"
+  ],
+  "checked": 0,
+  "fixable": 0,
+  "manualReview": {
+    "status": "PASS",
+    "studioClaims": "Состав услуги и формулировка CTA сверены с живой страницей услуги и портфолио; цены, сроки, гарантии и вымышленные кейсы отсутствуют.",
+    "research": "Топ-5 по запросу что входит в брендбук; угол приёмки готового комплекта, без нормативных утверждений."
+  }
+}

@@ -448,7 +448,7 @@
     },
     {
       "order": 20,
-      "status": "pending",
+      "status": "done",
       "cluster": "firstil",
       "alias": "sostav-brendbuka",
       "title": "Что входит в брендбук и как принять его у дизайнера",
@@ -460,7 +460,12 @@
         "/blog/instrumenty-dlya-firmennogo-stilya"
       ],
       "notes": "Информационный интент. Как проверить комплект правил, исходников и примеров перед передачей команде. Без обзора сервисов и без ТЗ на фирстиль. Keys.so, Москва, 25.11.2026: 156 широкая, 60 в кавычках, 60 точная в месяц.",
-      "source": "task-#4921"
+      "source": "task-#4921",
+      "resourceId": 139,
+      "url": "https://ne-prosto.ru/blog/sostav-brendbuka",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T23:46:30.116391+03:00",
+      "chars": 6507
     },
     {
       "order": 21,
