@@ -1,0 +1,21 @@
+{
+  "alias": "proverka-adaptivnosti-sajta",
+  "pagetitle": "Проверка адаптивности сайта перед приёмкой",
+  "titl": "Проверка адаптивности сайта перед приёмкой — Непросто",
+  "description": "Проверка адаптивности сайта перед приёмкой: как пройти меню, проверить таблицы и формы на телефоне, заметить ошибки и передать понятные замечания разработчику.",
+  "introtext": "Как проверить меню, таблицы и формы на разных экранах перед приёмкой сайта и передать разработчику замечания, которые он сможет повторить.",
+  "contentFile": "sites/ne-prosto/seo/blog/proverka-adaptivnosti-sajta/article.html",
+  "cover": "sites/ne-prosto/seo/blog/proverka-adaptivnosti-sajta/cover.png",
+  "coverAlt": "Один сайт на мониторе, планшете и телефоне с разным расположением блоков",
+  "images": [
+    {
+      "file": "sites/ne-prosto/seo/blog/proverka-adaptivnosti-sajta/proverka.png",
+      "name": "proverka"
+    }
+  ],
+  "cta": {
+    "title": "Готовите сайт к запуску?",
+    "text": "Разберём задачи сайта и состав страниц для разработки.",
+    "button": "Обсудить мою задачу"
+  }
+}

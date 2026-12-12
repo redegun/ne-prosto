@@ -469,7 +469,7 @@
     },
     {
       "order": 21,
-      "status": "pending",
+      "status": "done",
       "cluster": "sajty",
       "alias": "proverka-adaptivnosti-sajta",
       "title": "Как проверить адаптивность сайта перед приёмкой",
@@ -481,7 +481,12 @@
         "/blog/etapy-razrabotki-sajta"
       ],
       "notes": "Информационный интент. Проверка меню, таблиц, форм и навигации на разных экранах. Скорость загрузки за рамками. Keys.so, Москва, 25.11.2026: 81 широкая, 20 в кавычках, 20 точная в месяц.",
-      "source": "task-#4921"
+      "source": "task-#4921",
+      "resourceId": 140,
+      "url": "https://ne-prosto.ru/blog/proverka-adaptivnosti-sajta",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T23:46:39.262494+03:00",
+      "chars": 6699
     },
     {
       "order": 22,

@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "fails": [],
+  "warnings": [],
+  "warningsTotal": 0,
+  "infra": [],
+  "models": {},
+  "sourcesFetched": [
+    "https://developer.chrome.com/docs/devtools/device-mode",
+    "https://ne-prosto.ru/blog/etapy-razrabotki-sajta",
+    "https://ne-prosto.ru/portfolio/",
+    "https://ne-prosto.ru/uslugi/sajtyi"
+  ],
+  "checked": 0,
+  "fixable": 0,
+  "manualReview": {
+    "status": "PASS",
+    "studioClaims": [
+      {
+        "claim": "Студия готовит макеты для компьютера и телефона, верстает и программирует сайт",
+        "source": "https://ne-prosto.ru/uslugi/sajtyi",
+        "result": "Подтверждено разделом «Дизайн, разработка, наполнение»"
+      },
+      {
+        "claim": "Обсуждение задачи и состава страниц",
+        "source": "https://ne-prosto.ru/uslugi/sajtyi",
+        "result": "Подтверждено разделом «Сначала — задача»"
+      }
+    ],
+    "technicalClaims": [
+      {
+        "claim": "Режим устройств Chrome меняет ширину и ориентацию; имитация приблизительна, нужна проверка на реальном телефоне",
+        "source": "https://developer.chrome.com/docs/devtools/device-mode",
+        "sections": [
+          "Limitations",
+          "Responsive Viewport Mode",
+          "Rotate the viewport to landscape orientation"
+        ],
+        "result": "Подтверждено"
+      }
+    ],
+    "notes": "Остальной текст — рекомендации по приёмке, без цен, сроков, гарантий и кейсов студии. Числовых технических порогов и нормативных утверждений нет."
+  }
+}
