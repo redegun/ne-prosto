@@ -1,0 +1,21 @@
+{
+  "alias": "ocenka-effektivnosti-reklamnoj-kampanii",
+  "pagetitle": "Как оценить эффективность рекламной кампании по заявкам",
+  "titl": "Как оценить эффективность рекламной кампании по заявкам",
+  "description": "Как оценить эффективность рекламной кампании по заявкам: сверить расходы и обращения, проверить качество, сравнить каналы и принять решение по итогам отчёта.",
+  "introtext": "В отчёте заявок стало больше, а заказов пока не прибавилось. Разбираем, как связать расходы на рекламу с качеством обращений и сравнить каналы.",
+  "contentFile": "sites/ne-prosto/seo/blog/ocenka-effektivnosti-reklamnoj-kampanii/article.html",
+  "cover": "sites/ne-prosto/seo/blog/ocenka-effektivnosti-reklamnoj-kampanii/cover.png",
+  "coverAlt": "Отбор подходящих заявок из общего потока рекламных обращений",
+  "images": [
+    {
+      "file": "sites/ne-prosto/seo/blog/ocenka-effektivnosti-reklamnoj-kampanii/sverka.png",
+      "name": "sverka"
+    }
+  ],
+  "cta": {
+    "title": "Готовите новую рекламную кампанию?",
+    "text": "Поможем определить главную мысль и выразить её в рекламных материалах.",
+    "button": "Обсудить мою задачу"
+  }
+}

@@ -490,7 +490,7 @@
     },
     {
       "order": 22,
-      "status": "pending",
+      "status": "done",
       "cluster": "reklama",
       "alias": "ocenka-effektivnosti-reklamnoj-kampanii",
       "title": "Как оценить эффективность рекламной кампании по заявкам",
@@ -502,7 +502,12 @@
         "/blog/koncepciya-reklamnoj-kampanii"
       ],
       "notes": "Информационный интент. Как сверить расходы, заявки и их качество после запуска. Без разбора структуры сайта и без выбора оффера. Keys.so, Москва, 25.11.2026: 50 широкая, 4 в кавычках, 4 точная в месяц.",
-      "source": "task-#4921"
+      "source": "task-#4921",
+      "resourceId": 141,
+      "url": "https://ne-prosto.ru/blog/ocenka-effektivnosti-reklamnoj-kampanii",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T23:45:58.775077+03:00",
+      "chars": 6402
     },
     {
       "order": 23,

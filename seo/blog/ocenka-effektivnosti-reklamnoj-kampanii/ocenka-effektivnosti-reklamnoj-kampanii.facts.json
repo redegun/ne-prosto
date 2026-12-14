@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "fails": [],
+  "warnings": [],
+  "warningsTotal": 0,
+  "infra": [],
+  "models": {},
+  "sourcesFetched": [
+    "https://direct.yandex.ru/base/articles/ehffektivnost-reklamy",
+    "https://ne-prosto.ru/blog/koncepciya-reklamnoj-kampanii",
+    "https://ne-prosto.ru/blog/mediaplan-reklamnoj-kampanii",
+    "https://ne-prosto.ru/portfolio/",
+    "https://ne-prosto.ru/uslugi/reklamnyie-kampanii"
+  ],
+  "checked": 0,
+  "fixable": 0
+}
