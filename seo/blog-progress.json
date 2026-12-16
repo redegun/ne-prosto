@@ -511,7 +511,7 @@
     },
     {
       "order": 23,
-      "status": "pending",
+      "status": "done",
       "cluster": "firstil",
       "alias": "ohrannoe-pole-logotipa",
       "title": "Охранное поле логотипа: как проверить отступы на макете",
@@ -523,7 +523,12 @@
         "/blog/tovarnyj-znak-i-logotip"
       ],
       "notes": "Информационный интент. Как измерить свободное пространство вокруг знака на носителе. Без юридической охраны и без обзора брендбука. Keys.so, Москва, 25.11.2026: 509 широкая, 148 в кавычках, 148 точная в месяц.",
-      "source": "task-#4921"
+      "source": "task-#4921",
+      "resourceId": 142,
+      "url": "https://ne-prosto.ru/blog/ohrannoe-pole-logotipa",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T23:48:19.791179+03:00",
+      "chars": 6386
     },
     {
       "order": 24,

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "fails": [],
+  "warnings": [],
+  "warningsTotal": 0,
+  "infra": [],
+  "models": {},
+  "sourcesFetched": [
+    "https://ne-prosto.ru/blog/tovarnyj-znak-i-logotip",
+    "https://ne-prosto.ru/portfolio/",
+    "https://ne-prosto.ru/uslugi/logotipyi-firmennyie-stili",
+    "https://unitile.ru/partners/style_guidelines/"
+  ],
+  "checked": 0,
+  "fixable": 0,
+  "manualReview": {
+    "status": "PASS",
+    "reviewedAt": "2026-12-16",
+    "serviceClaim": "Обсуждение применения знака на носителях: подтверждено страницей услуги; цены, сроки, гарантии, кейсы и состав пакетов не заявлены.",
+    "primarySource": "https://ne-prosto.ru/uslugi/logotipyi-firmennyie-stili",
+    "designSource": "https://unitile.ru/partners/style_guidelines/",
+    "claims": [
+      "Охранное поле задаёт минимальный свободный отступ, большее пространство допустимо.",
+      "Модуль может быть связан с элементом логотипа; правило выбирают для конкретного знака.",
+      "Минимальный размер и пропорции проверяются отдельно."
+    ],
+    "humanizeReview": "Пять проходов: структура, конкретика, синтаксис, ритм, слова. Изменения не потребовались; цифры не добавлены ради предупреждения линтера."
+  }
+}
