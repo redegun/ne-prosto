@@ -532,7 +532,7 @@
     },
     {
       "order": 24,
-      "status": "pending",
+      "status": "done",
       "cluster": "sajty",
       "alias": "rezervnoe-kopirovanie-sajta",
       "title": "Резервное копирование сайта: как проверить, что копия восстановится",
@@ -545,7 +545,12 @@
         "/blog/etapy-razrabotki-sajta"
       ],
       "notes": "Информационный интент. Что сохранить, где хранить и как проверить восстановление отдельно от рабочего сайта. Без сценария переезда. Keys.so, Москва, 25.11.2026: 119 широкая, 2 в кавычках, 2 точная в месяц.",
-      "source": "task-#4921"
+      "source": "task-#4921",
+      "resourceId": 143,
+      "url": "https://ne-prosto.ru/blog/rezervnoe-kopirovanie-sajta",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T23:46:15.398432+03:00",
+      "chars": 6365
     },
     {
       "order": 25,

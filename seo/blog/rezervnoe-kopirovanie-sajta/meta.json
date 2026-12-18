@@ -1,0 +1,21 @@
+{
+  "alias": "rezervnoe-kopirovanie-sajta",
+  "pagetitle": "Резервное копирование сайта: как проверить восстановление",
+  "titl": "Резервное копирование сайта: проверка восстановления",
+  "description": "Резервное копирование сайта: что сохранить, где хранить архивы и как проверить восстановление отдельно от рабочего сайта. Памятка владельцу небольшого бизнеса.",
+  "introtext": "Архив сайта ещё нужно проверить. Рассказываем, как сверить состав копии, организовать хранение и безопасно проверить восстановление на отдельной площадке.",
+  "contentFile": "sites/ne-prosto/seo/blog/rezervnoe-kopirovanie-sajta/article.html",
+  "cover": "sites/ne-prosto/seo/blog/rezervnoe-kopirovanie-sajta/cover.png",
+  "coverAlt": "Резервная копия сайта в отдельном хранилище",
+  "images": [
+    {
+      "file": "sites/ne-prosto/seo/blog/rezervnoe-kopirovanie-sajta/proverka.png",
+      "name": "proverka"
+    }
+  ],
+  "cta": {
+    "title": "Кто отвечает за копии вашего сайта?",
+    "text": "Разберём задачи по поддержке и состояние вашего сайта.",
+    "button": "Обсудить мою задачу"
+  }
+}
