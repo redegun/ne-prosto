@@ -554,7 +554,7 @@
     },
     {
       "order": 25,
-      "status": "pending",
+      "status": "done",
       "cluster": "sajty",
       "alias": "kontent-dlya-sajta-inventarizaciya",
       "title": "Контент для сайта: как собрать материалы и назначить ответственных",
@@ -566,7 +566,12 @@
         "/blog/korporativnyj-sajt-razdely"
       ],
       "notes": "Информационный интент. Как вести реестр материалов, согласовать авторство и собрать файлы. Без выбора разделов, написания кейса и поиска стоков. Keys.so, Москва, 25.11.2026: 3189 широкая, 3 в кавычках, 3 точная в месяц.",
-      "source": "task-#4921"
+      "source": "task-#4921",
+      "resourceId": 144,
+      "url": "https://ne-prosto.ru/blog/kontent-dlya-sajta-inventarizaciya",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T23:47:07.847152+03:00",
+      "chars": 6679
     },
     {
       "order": 26,

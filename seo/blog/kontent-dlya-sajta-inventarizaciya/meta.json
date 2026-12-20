@@ -1,0 +1,21 @@
+{
+  "alias": "kontent-dlya-sajta-inventarizaciya",
+  "pagetitle": "Контент для сайта: как собрать материалы и назначить ответственных",
+  "titl": "Контент для сайта: как собрать материалы — Непросто",
+  "description": "Как собрать контент для сайта в общий реестр: назначить ответственных за тексты и фото, согласовать версии файлов и передать готовые материалы для наполнения.",
+  "introtext": "Как собрать тексты, фотографии и документы для сайта в одном месте. Разбираем реестр материалов, роли сотрудников и передачу согласованных файлов.",
+  "contentFile": "sites/ne-prosto/seo/blog/kontent-dlya-sajta-inventarizaciya/article.html",
+  "cover": "sites/ne-prosto/seo/blog/kontent-dlya-sajta-inventarizaciya/cover.png",
+  "coverAlt": "Папки и лотки с материалами для наполнения сайта",
+  "images": [
+    {
+      "file": "sites/ne-prosto/seo/blog/kontent-dlya-sajta-inventarizaciya/reestr.png",
+      "name": "reestr"
+    }
+  ],
+  "cta": {
+    "title": "Кто соберёт материалы для сайта?",
+    "text": "Разберём задачу, состав материалов и структуру будущего сайта.",
+    "button": "Обсудить мою задачу"
+  }
+}

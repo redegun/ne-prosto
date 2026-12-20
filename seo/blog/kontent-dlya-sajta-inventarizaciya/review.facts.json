@@ -1,0 +1,135 @@
+{
+  "topic": "контент для сайта",
+  "dedup": {
+    "sitemap": true,
+    "feed": true,
+    "modx_including_drafts": true,
+    "result": "no overlap; inventory and approval, not site sections or writing cases"
+  },
+  "research": {
+    "query": "контент для сайта",
+    "results": [
+      "https://b2b.yandex.ru/adv/edu/materials/vidy-kontenta",
+      "https://ru.wiktionary.org/wiki/контент",
+      "https://www.reg.ru/blog/kontent-sajta/",
+      "https://practicum.yandex.ru/blog/osnovnye-vidy-kontenta/",
+      "https://neiros.ru/blog/content/chto-takoe-kontent-v-obshchem-ponimanii-i-otkuda-on-beretsya/"
+    ],
+    "limitations": "CAPTCHA у одного движка; служебный genanswer исключён. Викисловарь 403, reg.ru пустой HTML и Crawl4AI 502. Остальные страницы доступны.",
+    "intent": "Объяснение видов контента и маркетинговой стратегии.",
+    "gap": "Передача материалов на разработку: построчный реестр, проверяющий и согласующий, версии и доступ к оригиналам.",
+    "external_facts_used": false
+  },
+  "manual_client_facts": [
+    {
+      "claim": "На брифе разбираем задачу, состав материалов и структуру",
+      "source": "https://ne-prosto.ru/uslugi/sajtyi",
+      "verdict": "PASS"
+    },
+    {
+      "claim": "Дизайн, разработка и наполнение сайта",
+      "source": "https://ne-prosto.ru/uslugi/sajtyi",
+      "verdict": "PASS"
+    }
+  ],
+  "manual_review": "Условный пример обозначен. Цен, сроков студии, гарантий и кейсов нет. Советы не выданы за внутренние регламенты студии.",
+  "humanize_first": {
+    "labels": 0,
+    "leaks": 0,
+    "not_but": 0,
+    "morals": 0,
+    "callouts": 0
+  },
+  "humanize_final": {
+    "labels": 0,
+    "leaks": 0,
+    "not_but": 0,
+    "morals": 0,
+    "callouts": 0
+  },
+  "humanize_warn_review": "Нет цифр: статья о порядке передачи материалов. Добавлены конкретные примеры строк, ролей и состояний; количественные утверждения не нужны.",
+  "live_qa": {
+    "url": "https://ne-prosto.ru/blog/kontent-dlya-sajta-inventarizaciya",
+    "checks": {
+      "http": true,
+      "one_h1": true,
+      "title": true,
+      "description": true,
+      "og": true,
+      "article_body": true,
+      "cta": true,
+      "contents": true,
+      "images": true,
+      "og_size": true,
+      "links": true,
+      "feed": true,
+      "mobile": true
+    },
+    "warnings": [],
+    "og_size": [
+      1536,
+      1024
+    ],
+    "images": {
+      "https://ne-prosto.ru/assets/components/phpthumbof/cache/kontent-dlya-sajta-inventarizaciya.7e3472e08759fdea1f4d30c3669a4bab.jpg": {
+        "status": 200,
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "https://ne-prosto.ru/images/godnota/blog/kontent-dlya-sajta-inventarizaciya/reestr.jpg": {
+        "status": 200,
+        "size": [
+          1200,
+          800
+        ]
+      }
+    },
+    "links": {
+      "/blog/korporativnyj-sajt-razdely": 200,
+      "/soglasie-na-obrabotku-personalnyh-dannyh": 200,
+      "/politika-konfidencialnosti": 200,
+      "/blog/etapy-razrabotki-sajta": 200,
+      "/uslugi/sajtyi": 200
+    },
+    "sitemap": true,
+    "pass": true,
+    "browser_transport": "Chromium direct ERR_EMPTY_RESPONSE; live HTML/assets relayed with curl --noproxy *; external analytics blocked",
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390,
+      "broken": [],
+      "toc": true,
+      "hero": [
+        {
+          "width": 350,
+          "height": 233,
+          "naturalWidth": 390,
+          "naturalHeight": 260,
+          "objectFit": "fill"
+        }
+      ],
+      "pass": true,
+      "desktopHero": {
+        "width": 780,
+        "height": 520,
+        "naturalWidth": 780,
+        "naturalHeight": 520,
+        "objectFit": "fill"
+      }
+    }
+  },
+  "indexnow": [
+    "INDEXNOW https://yandex.com/indexnow -> 202",
+    "INDEXNOW https://api.indexnow.org/indexnow -> 200"
+  ],
+  "image_review": {
+    "generator": "openai/gpt-image-2.6",
+    "cover": "1536x1024",
+    "body": "1200x800",
+    "people": "нет людей",
+    "text_or_logos": false,
+    "visually_inspected": true
+  }
+}
