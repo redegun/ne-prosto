@@ -575,7 +575,7 @@
     },
     {
       "order": 26,
-      "status": "pending",
+      "status": "done",
       "cluster": "firstil",
       "alias": "firmennyj-pattern",
       "title": "Фирменный паттерн: где он нужен и как проверить его на носителях",
@@ -587,7 +587,12 @@
         "/blog/instrumenty-dlya-firmennogo-stilya"
       ],
       "notes": "Информационный интент. Как проверить повтор, масштаб и читаемость паттерна на разных носителях. Без подбора палитры и без дизайна упаковки. Keys.so, Москва, 25.11.2026: 330 широкая, 34 в кавычках, 30 точная в месяц.",
-      "source": "task-#4921"
+      "source": "task-#4921",
+      "resourceId": 145,
+      "url": "https://ne-prosto.ru/blog/firmennyj-pattern",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T23:50:36.848162+03:00",
+      "chars": 6753
     },
     {
       "order": 27,

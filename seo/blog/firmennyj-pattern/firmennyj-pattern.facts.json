@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "fails": [],
+  "warnings": [],
+  "warningsTotal": 0,
+  "infra": [],
+  "models": {},
+  "sourcesFetched": [
+    "https://ne-prosto.ru/blog/instrumenty-dlya-firmennogo-stilya",
+    "https://ne-prosto.ru/blog/ohrannoe-pole-logotipa",
+    "https://ne-prosto.ru/portfolio/",
+    "https://ne-prosto.ru/uslugi/logotipyi-firmennyie-stili"
+  ],
+  "checked": 0,
+  "fixable": 0,
+  "manualReview": {
+    "status": "PASS",
+    "claims": [
+      {
+        "claim": "Студия работает со знаком, цветом, типографикой и графикой; показывает решение на носителях.",
+        "verdict": "confirmed",
+        "source": "https://ne-prosto.ru/uslugi/logotipyi-firmennyie-stili"
+      }
+    ],
+    "excluded": "Цены, сроки, гарантии, реальные кейсы и численные результаты не заявлены. Советы по приёмке не выданы за обязательный состав услуги.",
+    "dedup": "sitemap.xml, /blog/, np-publish.php list: alias и интент свободны; новых черновиков Лены нет."
+  },
+  "research": {
+    "query": "фирменный паттерн",
+    "search": "scripts/web-search.py через VPS; нерелевантная выдача уточнена резервным поиском",
+    "reviewed": [
+      "https://vincentbrand.ru/tpost/mocxf5y5k1-firmennii-pattern-v-brendinge",
+      "https://endylab.ru/blog/patterny-v-dizajne-chto-ehto-prostymi-slovami",
+      "https://veonix.ru/blog/chto-takoe-pattern-v-dizajne/",
+      "https://none.ru/solutions/logistics/328-merch-concept-pattern",
+      "https://kalmgu.ru/universitet/brandbook/firmennyj-pattern/"
+    ],
+    "intent": "Понятие, назначение и примеры применения; у студий — виды и инструменты.",
+    "angle": "Приёмка на носителях: стыки, масштаб, текст, обрезка и передача сотруднику.",
+    "normativeClaims": 0
+  },
+  "images": {
+    "generator": "GPT Image 2.6 через VPS guard",
+    "cover": [
+      1536,
+      1024
+    ],
+    "body": [
+      1200,
+      800
+    ],
+    "visualReview": "PASS: нет людей, текста и логотипов",
+    "imgCheck": "PASS",
+    "siteWarnings": [
+      "picture/srcset выбирает 390/780 px, исходник и og:image 1536",
+      "Article JSON-LD отсутствует в шаблоне"
+    ],
+    "issue": "https://github.com/redegun/ne-prosto/issues/8"
+  }
+}
