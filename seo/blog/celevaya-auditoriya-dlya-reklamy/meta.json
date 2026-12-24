@@ -1,0 +1,21 @@
+{
+  "alias": "celevaya-auditoriya-dlya-reklamy",
+  "pagetitle": "Как определить целевую аудиторию для рекламы по данным о клиентах",
+  "titl": "Как определить целевую аудиторию для рекламы — Непросто",
+  "description": "Как определить целевую аудиторию для рекламы по истории заказов и интервью: выделить группы покупателей, проверить причины выбора и подготовить задание для кампании.",
+  "introtext": "История заказов и разговоры с покупателями помогают понять, кому адресовать рекламу. Разбираем, как выделить группы и передать их описание для кампании.",
+  "contentFile": "sites/ne-prosto/seo/blog/celevaya-auditoriya-dlya-reklamy/article.html",
+  "cover": "sites/ne-prosto/seo/blog/celevaya-auditoriya-dlya-reklamy/cover.png",
+  "coverAlt": "Карточки заказов и предметы, сгруппированные для анализа целевой аудитории рекламы",
+  "images": [
+    {
+      "file": "sites/ne-prosto/seo/blog/celevaya-auditoriya-dlya-reklamy/segmenty.png",
+      "name": "segmenty"
+    }
+  ],
+  "cta": {
+    "title": "Кому адресована ваша реклама?",
+    "text": "Обсудим главную мысль и оформление кампании для ваших покупателей.",
+    "button": "Обсудить мою задачу"
+  }
+}

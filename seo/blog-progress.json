@@ -596,7 +596,7 @@
     },
     {
       "order": 27,
-      "status": "pending",
+      "status": "done",
       "cluster": "reklama",
       "alias": "celevaya-auditoriya-dlya-reklamy",
       "title": "Как определить целевую аудиторию для рекламы по данным о клиентах",
@@ -608,7 +608,12 @@
         "/blog/utp-kak-sformulirovat"
       ],
       "notes": "Информационный интент. Как из интервью и истории заказов собрать сегменты для показа. Без формулирования УТП и выбора художественной идеи. Keys.so, Москва, 25.11.2026: 27 широкая, 2 в кавычках, 2 точная в месяц.",
-      "source": "task-#4921"
+      "source": "task-#4921",
+      "resourceId": 146,
+      "url": "https://ne-prosto.ru/blog/celevaya-auditoriya-dlya-reklamy",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T23:47:08.662106+03:00",
+      "chars": 6791
     },
     {
       "order": 28,

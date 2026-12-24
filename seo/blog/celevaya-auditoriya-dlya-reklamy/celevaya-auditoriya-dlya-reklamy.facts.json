@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "fails": [],
+  "warnings": [],
+  "warningsTotal": 0,
+  "infra": [],
+  "models": {},
+  "sourcesFetched": [
+    "https://ne-prosto.ru/blog/ocenka-effektivnosti-reklamnoj-kampanii",
+    "https://ne-prosto.ru/blog/utp-kak-sformulirovat",
+    "https://ne-prosto.ru/portfolio/",
+    "https://ne-prosto.ru/uslugi/reklamnyie-kampanii"
+  ],
+  "checked": 0,
+  "fixable": 0,
+  "manualReview": {
+    "result": "PASS",
+    "studioClaims": [
+      {
+        "claim": "Начинаем с содержания: главная мысль, концепция, оформление и адаптация к носителям",
+        "source": "https://ne-prosto.ru/uslugi/reklamnyie-kampanii",
+        "result": "confirmed"
+      }
+    ],
+    "notes": "Цен, сроков, гарантий, кейсов и чисел из практики нет. Примеры условные. Настройки площадок и правовые нормы не описываются."
+  },
+  "research": {
+    "query": "как определить целевую аудиторию для рекламы",
+    "method": "scripts/web-search.py через VPS",
+    "usableTop5": [
+      "https://t-j.ru/target-audience/",
+      "https://b2b.yandex.ru/adv/edu/materials/celevaya-auditoriya",
+      "https://practicum.yandex.ru/blog/chto-takoe-tselevaya-auditoriya/",
+      "https://mwi.me/marketing-guides/analiz-tselevoy-auditorii-polnyy-gayd-2026/",
+      "https://ads.vk.ru/insights/kak-segmentirovat-celevuyu-auditoriyu"
+    ],
+    "limitation": "VK недоступен с Office; четыре материала прочитаны, выводы о технических настройках и нормы не используются. Мусорные первые два результата исключены.",
+    "angle": "От заказов и интервью к описанию групп и проверке новых обращений; без вымышленных демографических портретов."
+  }
+}
